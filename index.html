@@ -24,6 +24,17 @@ h1{position:relative;margin:0;font-size:34px;font-weight:650;letter-spacing:7px;
 @keyframes appear{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes float{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,-12px,0)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a, button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus, button:focus {
+    outline: none;
+}
 </style>
 </head>
 <body>
