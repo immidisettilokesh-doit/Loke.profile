@@ -3,39 +3,45 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#10131b">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="LOKE — connect with me.">
 <title>LOKE</title>
 <style>
-:root{color-scheme:dark;--line:rgba(255,255,255,.24)}
+:root{color-scheme:dark;--gold:#d8b56a;--gold-light:#f5dfa0;--muted:#aaa18e}
 *{box-sizing:border-box}
-body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;overflow-x:hidden;color:#f8f9ff;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;background:radial-gradient(ellipse at 18% 12%,#71809b 0,transparent 38%),radial-gradient(ellipse at 85% 78%,#555d78 0,transparent 36%),linear-gradient(145deg,#10131b,#242b3b 52%,#111722);background-attachment:fixed}
-body:before,body:after{content:"";position:fixed;width:280px;height:280px;border-radius:50%;filter:blur(70px);opacity:.32;pointer-events:none;animation:float 12s ease-in-out infinite alternate}
-body:before{background:#9db8e8;top:-100px;left:-90px}body:after{background:#a9a5d6;bottom:-120px;right:-70px;animation-delay:-5s}
-.card{position:relative;width:min(100%,410px);padding:34px 25px 27px;border:1px solid var(--line);border-radius:34px;background:linear-gradient(145deg,rgba(255,255,255,.19),rgba(255,255,255,.055));box-shadow:0 28px 90px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.24);backdrop-filter:blur(28px) saturate(165%);-webkit-backdrop-filter:blur(28px) saturate(165%);text-align:center;animation:appear .9s cubic-bezier(.2,.8,.2,1) both}
-.card:before{content:"";position:absolute;inset:1px;border-radius:33px;background:linear-gradient(125deg,rgba(255,255,255,.15),transparent 36%,rgba(255,255,255,.045));pointer-events:none}
-.avatar-wrap{position:relative;width:126px;height:126px;margin:0 auto 22px;padding:5px;border-radius:50%;background:linear-gradient(145deg,rgba(255,255,255,.9),rgba(255,255,255,.12));box-shadow:0 12px 35px rgba(0,0,0,.28);animation:float 6s ease-in-out infinite}
-.avatar{display:block;width:100%;height:100%;object-fit:cover;object-position:center 38%;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:#d8d8d8}
-h1{position:relative;margin:0;font-size:34px;font-weight:650;letter-spacing:7px;text-shadow:0 2px 20px #fff3}
-.links{position:relative;display:grid;gap:13px;margin-top:30px}
-.link{min-height:57px;display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border:1px solid rgba(255,255,255,.22);border-radius:19px;background:rgba(255,255,255,.105);box-shadow:inset 0 1px 0 rgba(255,255,255,.17),0 8px 22px rgba(0,0,0,.12);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:#fff;text-decoration:none;font-size:15px;font-weight:520;transition:transform .28s ease,background .28s ease,border-color .28s ease}
-.link:hover,.link:focus-visible{transform:translateY(-3px) scale(1.015);background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.48);outline:none}
-.arrow{font-size:20px;color:rgba(255,255,255,.75)}
-.note{position:relative;color:rgba(255,255,255,.68);font-size:12px;line-height:1.6;margin:25px 4px 0}
-@keyframes appear{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
-@keyframes float{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,-12px,0)}}
+html{min-height:100%;background:#080808}
+body{margin:0;min-height:100svh;display:grid;place-items:center;padding:28px 18px;overflow-x:hidden;color:#f8f5ed;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;background:radial-gradient(ellipse at 12% 12%,rgba(179,129,42,.16),transparent 36%),radial-gradient(ellipse at 90% 82%,rgba(211,171,91,.12),transparent 34%),linear-gradient(145deg,#050505,#10100e 55%,#050505);background-attachment:fixed}
+body:before,body:after{content:"";position:fixed;width:300px;height:300px;border-radius:50%;filter:blur(95px);opacity:.24;pointer-events:none;animation:drift 13s ease-in-out infinite alternate}
+body:before{background:#bd8e35;top:-150px;left:-130px}body:after{background:#f0ce82;bottom:-170px;right:-130px;animation-delay:-6s}
+.card{position:relative;width:min(100%,430px);padding:22px 20px 25px;border:1px solid rgba(218,181,106,.34);border-radius:30px;background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.025));box-shadow:0 28px 90px rgba(0,0,0,.7),0 0 45px rgba(193,145,58,.09),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(28px) saturate(135%);-webkit-backdrop-filter:blur(28px) saturate(135%);animation:enter .85s cubic-bezier(.2,.8,.2,1) both}
+.card:before{content:"";position:absolute;inset:1px;border-radius:29px;background:linear-gradient(125deg,rgba(255,255,255,.09),transparent 38%,rgba(218,181,106,.045));pointer-events:none}
+.portrait-frame{position:relative;overflow:hidden;width:100%;height:clamp(280px,78vw,390px);margin:0 auto 23px;border-radius:22px;border:1px solid rgba(226,190,113,.58);background:#171512;box-shadow:0 14px 38px rgba(0,0,0,.48),0 0 28px rgba(218,181,106,.14)}
+.portrait{display:block;width:100%;height:100%;object-fit:cover;object-position:center 38%;filter:saturate(.94) contrast(1.04)}
+.portrait-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(0,0,0,.22));pointer-events:none}
+.brand{text-align:center;position:relative}
+h1{margin:0;color:#f6e6bd;font-size:35px;font-weight:650;letter-spacing:9px;text-indent:9px;text-shadow:0 0 18px rgba(220,180,96,.25)}
+.rule{width:58px;height:1px;margin:13px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent);box-shadow:0 0 10px rgba(218,181,106,.6)}
+.links{position:relative;display:grid;gap:12px;margin-top:25px}
+.link{min-height:56px;display:flex;align-items:center;justify-content:space-between;padding:15px 17px;border:1px solid rgba(218,181,106,.31);border-radius:17px;background:linear-gradient(110deg,rgba(218,181,106,.09),rgba(255,255,255,.035));box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 8px 22px rgba(0,0,0,.2);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#f6f0e2;text-decoration:none;font-size:15px;font-weight:540;letter-spacing:.2px;transition:transform .25s ease,border-color .25s ease,background .25s ease,box-shadow .25s ease}
+.link:hover,.link:focus-visible{transform:translateY(-2px);border-color:rgba(245,223,160,.82);background:rgba(218,181,106,.15);box-shadow:0 0 22px rgba(218,181,106,.12),inset 0 1px 0 rgba(255,255,255,.12);outline:none}
+.link-label{display:flex;align-items:center;gap:12px}.symbol{width:21px;color:var(--gold-light);font-size:18px;text-align:center}.arrow{color:var(--gold);font-size:19px}
+.note{position:relative;text-align:center;color:var(--muted);font-size:12px;letter-spacing:.35px;line-height:1.6;margin:23px 4px 0}
+@keyframes enter{from{opacity:0;transform:translateY(20px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(18px,-16px,0)}}
+@media(hover:none){.link:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main class="card">
-  <div class="avatar-wrap"><img class="avatar" src="profile.jpg" alt="Loke profile photo"></div>
-  <h1>LOKE</h1>
+  <div class="portrait-frame"><img class="portrait" src="profile.jpg" alt="LOKE profile portrait"></div>
+  <header class="brand"><h1>LOKE</h1><div class="rule" aria-hidden="true"></div></header>
   <nav class="links" aria-label="Contact links">
-    <a class="link" href="tel:+919666221161"><span>⌕ &nbsp; Call Me</span><span class="arrow">↗</span></a>
-    <a class="link" href="https://wa.me/919666221161" target="_blank" rel="noopener noreferrer"><span>◉ &nbsp; WhatsApp</span><span class="arrow">↗</span></a>
-    <a class="link" href="mailto:immidisettilokesh@gmail.com"><span>✉ &nbsp; Email Me</span><span class="arrow">↗</span></a>
-    <a class="link" href="https://www.instagram.com/loke__ox/" target="_blank" rel="noopener noreferrer"><span>◎ &nbsp; Instagram</span><span class="arrow">↗</span></a>
-    <a class="link" href="https://www.snapchat.com/add/loke_ox?share_id=3_lOzRPqD9g&locale=en-IN" target="_blank" rel="noopener noreferrer"><span>◉ &nbsp; Snapchat</span><span class="arrow">↗</span></a>
+    <a class="link" href="tel:+919666221161"><span class="link-label"><span class="symbol" aria-hidden="true">⌕</span>Call Me</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="link" href="https://wa.me/919666221161" target="_blank" rel="noopener noreferrer"><span class="link-label"><span class="symbol" aria-hidden="true">◉</span>WhatsApp</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="link" href="mailto:immidisettilokesh@gmail.com"><span class="link-label"><span class="symbol" aria-hidden="true">✉</span>Email Me</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="link" href="https://www.instagram.com/loke__ox/" target="_blank" rel="noopener noreferrer"><span class="link-label"><span class="symbol" aria-hidden="true">◎</span>Instagram</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="link" href="https://www.snapchat.com/add/loke_ox?share_id=3_lOzRPqD9g&amp;locale=en-IN" target="_blank" rel="noopener noreferrer"><span class="link-label"><span class="symbol" aria-hidden="true">◉</span>Snapchat</span><span class="arrow" aria-hidden="true">↗</span></a>
   </nav>
   <p class="note">Thanks for connecting.</p>
 </main>
